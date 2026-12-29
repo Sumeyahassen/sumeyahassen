@@ -1,39 +1,76 @@
-<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/55cd7aea-b16d-462b-bf03-460fe1ba6c9e" />
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Sumeya%20Hassen&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer&descAlignY=60" width="100%" alt="Sumeya Hassen, Software Engineer" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;ERP+(Odoo)+Developer;Data+Analysis+%26+AI;Web+and+Mobile+App+Builder" alt="Full-stack, Odoo ERP, data analysis and AI developer" />
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://sumeyahassenmohamed.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumeya-hassen-9711092a1/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumeyahassensumi@gmail.com)
 
+</div>
 
+## 👩‍💻 About Me
 
+I’m a software engineer based in **Addis Ababa, Ethiopia**. I enjoy turning real problems into working software, from a marketplace for farmers to models that help detect fraud.
 
+- 🌐 **Full-Stack:** web apps with React, Node.js, Express, MongoDB and PostgreSQL
+- 📱 **Mobile:** apps with Flutter and React Native
+- 🏢 **ERP:** custom Odoo modules for business workflows
+- 📊 **Data & AI:** data analysis, machine learning and RAG chatbots
 
+## 🚀 Featured Projects
 
+### 🌾 [Majet](https://github.com/Sumeyahassen/Majet) · [Live demo](https://majet-tau.vercel.app)
+A marketplace that connects Ethiopian farmers with customers through web, mobile and SMS, with the aim of making agricultural trade fair and direct.
 
+### 🚚 [Odoo Fleet Management](https://github.com/Sumeyahassen/odoo-custom)
+A custom fleet management system built on Odoo.
 
-# 💫 About Me:
-<br><br>🎓 Background: Software Engineer  <br>🔭 Focused On:  <br>  - Front-End Development (React)  <br>  - Full-Stack Development (Node.js, Express.js, MongoDB,PostgreSQL and React.js) ,  <br>  - Mobile Apps (Flutter, React Native)  <br> - ERP (ODOO)  <br>🌱 Currently Exploring:  <br>  - Artificial Intelligence (AI)  <br>  - Data Analaysis  <br>  - DevOps & Containerization  <br>
+### 💳 [Credit Risk Model](https://github.com/Sumeyahassen/credit-risk-model)
+Estimates credit risk for a buy-now-pay-later service from customer behaviour data, served through a REST API.
 
+### 🛡️ [Fraud Detection](https://github.com/Sumeyahassen/fraud-detection)
+Machine learning on e-commerce and bank card transactions, with feature engineering and handling of imbalanced data.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/sumeyahassensumeya) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sumeyahassensumeya) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sumeya-hassen-9711092a1/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@SumeyahassenSumi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumeyahassensumi@gmail.com) 
+### 🤖 [RAG Complaint Chatbot](https://github.com/Sumeyahassen/rag-complaint-chatbot)
+A retrieval-augmented chatbot built on a consumer complaint dataset.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)  ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)  ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)  ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Proto.io](https://img.shields.io/badge/Proto.io-161637?style=for-the-badge&logo=proto.io&logoColor=00e5ff) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sumeyahassen&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sumeyahassen&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sumeyahassen&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### 🏥 [Medical Telegram Warehouse](https://github.com/Sumeyahassen/medical-telegram-warehouse)
+A data pipeline that collects Telegram channel data, transforms it with dbt, analyses images with YOLOv8 and serves results through FastAPI.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sumeyahassen&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+### 🛢️ [Brent Oil Analysis](https://github.com/Sumeyahassen/brent-oil-change-point-analysis)
+Links major shifts in oil prices to world events using Bayesian change point analysis.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🛠️ Tech Stack
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sumeyahassen&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<div align="center">
 
----
-[![](https://visitcount.itsvg.in/api?id=sumeyahassen&icon=0&color=0)](https://visitcount.itsvg.in)
+![Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,flutter,dart,nodejs,express,python,fastapi,postgres,mongodb,firebase,docker,git,github,githubactions,figma&perline=10)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**ERP:** Odoo · **Data & AI:** Pandas · NumPy · Matplotlib · scikit-learn · dbt · RAG
+
+</div>
+
+## 🌱 Currently Learning
+- Deploying and monitoring ML models (MLOps)
+- Odoo module development for real business workflows
+- Cloud and containerization
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+![Stats](https://github-stats-extended.vercel.app/api?username=Sumeyahassen&show_icons=true&theme=tokyonight)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Sumeyahassen&layout=compact&theme=tokyonight&hide=html,css)
+
+![Streak](https://streak-stats.demolab.com/?user=Sumeyahassen&theme=tokyonight)
+
+![Contribution snake](https://raw.githubusercontent.com/Sumeyahassen/sumeyahassen/output/snake.svg)
+
+</div>
+
+## 🤝 Let’s Work Together
+I’m open to opportunities in full-stack development, ERP, data analysis and AI. If you have a project or a role in mind, send me an email or connect on LinkedIn.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%" alt="" />
